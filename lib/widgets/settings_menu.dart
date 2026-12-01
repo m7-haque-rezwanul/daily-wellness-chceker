@@ -1,4 +1,4 @@
-
+import '../screens/notification_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
@@ -36,7 +36,7 @@ class SettingsMenu extends StatelessWidget {
           Navigator.push(
             context,
             MaterialPageRoute(
-              builder: (_) => const SettingsScreen(),
+              builder: (_) => const NotificationScreen(),
             ),
           );
         }

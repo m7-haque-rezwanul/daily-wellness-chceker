@@ -2,7 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-
+import 'services/notification_service.dart';
 import 'firebase_options.dart';
 import 'models/habit.dart';
 import 'services/app_settings.dart';
@@ -19,7 +19,7 @@ Future<void> main() async {
 
   await HabitStore.instance.loadHabits();
   await AppSettings.instance.loadSettings();
-
+  await NotificationService.instance.initialize();
   runApp(const DailyWellnessApp());
 }
 
